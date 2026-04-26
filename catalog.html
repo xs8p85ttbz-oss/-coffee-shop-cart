@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | My first site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+    </ul>
+    <hr>
+    
+    <h1>Каталог кофе</h1>
+    
+    <!-- добавим блок фильтров для сортировки товаров--> 
+    <div class="filters">
+        <h3>Фильтр по категориям:</h3>
+        <button class="filter-btn active" data-category="все">Все</button> 
+        <button class="filter-btn" data-category="классический">Классический</button>
+        <button class="filter-btn" data-category="молочный">Молочный</button>
+        <button class="filter-btn" data-category="фильтр">Фильтр-кофе</button>
+    </div>
+    
+    <!-- контейнер для карточек товара (связываем с джавой из массива products) -->
+    <div id="products-container" class="products-grid"></div>
+    
+    <!-- опишем блок корзины--> 
+    <div class="cart-section">
+        <h2>Корзина</h2>
+        <div id="cart-items" class="cart-items"> <!-- нах и доб товар по айдишке-->
+            <p>Корзина пуста</p> <!-- по умолчанию-->
+        </div>
+        <div class="cart-total" id="cart-total">Итого: 0 ₽</div>
+        <!-- кнопка управления корзиной-->
+        <div class="cart-buttons">
+            <button id="clear-cart-btn" class="cart-btn clear-btn">Очистить корзину</button>
+            <button id="checkout-btn" class="cart-btn checkout-btn">Оплатить</button>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Все права защищены</p>
+    </footer>
+    
+    <!-- подкл джаву -->
+    <script src="script.js"></script>
+</body>
+</html>
